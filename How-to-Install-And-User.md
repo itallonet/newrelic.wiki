@@ -14,7 +14,7 @@ Add the following variables to your environment:
 - `IRNR_SERVICE_NAME`: Name of your service // >2.0 (use only `SERVICE_NAME` it for)
 - `IRNR_HOST_NAME`: Your host name // >2.0 (use only `HOST_NAME` it for)
 
-## **Usage  Examples:**
+## **Usage  Examples**
 
 ```markdown
 const  irNewRelic  =  require('itallorian-newrelic');
