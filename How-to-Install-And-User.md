@@ -8,11 +8,11 @@ npm install itallorian-newrelic
 
 Add the following variables to your environment:
 
-`IRNR_ACCOUNT_ID`: Your New Relic Account ID // >2.0 (ignore it if not)
-`IRNR_USER_KEY`: User key present in New Relic configuration // >2.0 (ignore it if not)
-`IRNR_INGESTION_KEY`: Ingestion key present in New Relic configuration // >2.0 (use only `LICENSE_KEY` it for)
-`IRNR_SERVICE_NAME`: Name of your service // >2.0 (use only `SERVICE_NAME` it for)
-`IRNR_HOST_NAME`: Your host name // >2.0 (use only `HOST_NAME` it for)
+- `IRNR_ACCOUNT_ID`: Your New Relic Account ID // >2.0 (ignore it if not)
+- `IRNR_USER_KEY`: User key present in New Relic configuration // >2.0 (ignore it if not)
+- `IRNR_INGESTION_KEY`: Ingestion key present in New Relic configuration // >2.0 (use only `LICENSE_KEY` it for)
+- `IRNR_SERVICE_NAME`: Name of your service // >2.0 (use only `SERVICE_NAME` it for)
+- `IRNR_HOST_NAME`: Your host name // >2.0 (use only `HOST_NAME` it for)
 
 ## **Usage  Examples:**
 
